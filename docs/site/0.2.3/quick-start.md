@@ -27,7 +27,7 @@ permalink: /seedctl/documentation/0.2.3/quick-start/
 For [Linux](https://www.kernel.org/){:target="_blank"}, do the following:
 
 ```sh
-bash <(curl -fsSL {{ url_full }}/seedctl/linux.sh)
+curl -fsSL {{ url_full }}/seedctl/linux.sh | sh
 ```
 
 Para [Windows](https://www.microsoft.com/windows/){:target="_blank"}:

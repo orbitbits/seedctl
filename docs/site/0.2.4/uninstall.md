@@ -23,13 +23,13 @@ To uninstall, simply **delete the binary**, or if you want a **complete cleanup*
 For [Linux](https://www.kernel.org/){:target="_blank"}:
 
 ```sh
-bash <(curl -fsSL {{ url_full }}/seedctl/linux.sh) --uninstall
+curl -fsSL {{ url_full }}/seedctl/linux.sh | sh -s -- --uninstall
 ```
 
 For [macOS](https://www.apple.com/macos/){:target="_blank"}:
 
 ```sh
-bash <(curl -fsSL {{ url_full }}/seedctl/macos.sh) --uninstall
+curl -fsSL {{ url_full }}/seedctl/macos.sh | sh -s -- --uninstall
 ```
 
 Para [Windows](https://www.microsoft.com/windows/){:target="_blank"}:

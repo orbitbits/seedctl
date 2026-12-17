@@ -27,13 +27,13 @@ permalink: /seedctl/documentation/0.2.4/quick-start/
 For [Linux](https://www.kernel.org/){:target="_blank"}, do the following:
 
 ```sh
-bash <(curl -fsSL {{ url_full }}/seedctl/linux.sh)
+curl -fsSL {{ url_full }}/seedctl/linux.sh | sh
 ```
 
 For [macOS](https://www.apple.com/macos/){:target="_blank"}:
 
 ```sh
-bash <(curl -fsSL {{ url_full }}/seedctl/macos.sh)
+curl -fsSL {{ url_full }}/seedctl/macos.sh | sh
 ```
 
 Para [Windows](https://www.microsoft.com/windows/){:target="_blank"}:
