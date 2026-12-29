@@ -229,3 +229,11 @@ jobs:
             dist/*
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  notify-site:
+    name: Update orbitbits.com
+    needs: release
+    permissions: {}
+    uses: ./.github/workflows/docs.yml
+    secrets:
+      ORBITBITS_SITE_TOKEN: ${{ secrets.ORBITBITS_SITE_TOKEN }}

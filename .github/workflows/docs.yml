@@ -1,20 +1,22 @@
 name: Update Site Documentation
 
-# The documentation in docs/site/<version>/ is published by orbitbits.com, which
-# downloads it at build time. This asks the site to rebuild after it changes.
+# orbitbits.com downloads the documentation (docs/site/<version>/) and the installers
+# at build time. This asks the site to rebuild after they change on main and, called
+# by release.yml, after a release: the site shows a version only when its tag exists.
 
 on:
   push:
     branches: [main]
     paths:
       - 'docs/site/**'
+      - 'installer/**'
+  workflow_call:
+    secrets:
+      ORBITBITS_SITE_TOKEN:
+        required: false
   workflow_dispatch:
 
 permissions: {}
-
-concurrency:
-  group: site-docs
-  cancel-in-progress: true
 
 jobs:
   notify-site:
